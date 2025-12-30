@@ -1,0 +1,17 @@
+<<<<<<< HEAD
+module:FoundationCode
+application
+application.JUnitTests
+databasePart1
+logic
+model
+pages
+=======
+module:FoundationCode
+application
+application.JUnitTests
+databasePart1
+logic
+model
+pages
+>>>>>>> b68b01120e2ab0aac6149ccca8f91b1142f54d02
